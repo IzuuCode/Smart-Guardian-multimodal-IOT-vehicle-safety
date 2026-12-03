@@ -70,7 +70,7 @@ Install via **Sketch > Include Library > Manage Libraries**[cite: 14, 17]:
 * `Adafruit SSD1306` & `Adafruit GFX Library`[cite: 14]
 * `Adafruit MPU6050` & `Adafruit Unified Sensor`[cite: 17]
 * `TinyGPSPlus` (for NEO-6M NMEA parsing)
-* `ESP Mail Client` by Mobizt[cite: 14, 17]
+* `ESP Mail Client` by Mobizt[cite: 14, 17].
 
 ---
 
